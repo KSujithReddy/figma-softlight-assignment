@@ -1,0 +1,204 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #f3f3f3;
+  display: flex;
+  justify-content: center;
+}
+
+.phone {
+  position: relative;
+  width: 393px;
+  height: 852px;
+  background: #ffffff;
+  border-radius: 40px;
+  margin: 40px 0;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+/* reset paragraphs so they don’t add default margins */
+p {
+  margin: 0;
+}
+.node-1_75 {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 393px;
+  height: 852px;
+  border-radius: 32px;
+  background-color: rgba(250, 250, 250, 1);
+}
+
+.node-1_110 {
+  position: absolute;
+  left: 0px;
+  top: 831px;
+  width: 393px;
+  height: 21px;
+}
+
+.node-1_111 {
+  position: absolute;
+  left: 127.00000000000011px;
+  top: 839px;
+  width: 139px;
+  height: 5px;
+  border-radius: 100px;
+  background-color: rgba(44, 25, 77, 1);
+}
+
+.node-1_112 {
+  position: absolute;
+  left: 32.000000000000114px;
+  top: 170px;
+  width: 154px;
+  height: 58px;
+  background-color: rgba(54, 51, 65, 1);
+  font-size: 48px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 57.60000228881836px;
+  color: rgba(54, 51, 65, 1);
+}
+
+.node-1_114 {
+  position: absolute;
+  left: 32.000000000000114px;
+  top: 252px;
+  width: 329px;
+  height: 117px;
+  display: flex;
+  flex-direction: column;
+}
+
+.node-1_115 {
+  position: absolute;
+  left: 32.000000000000114px;
+  top: 252px;
+  width: 329px;
+  height: 58px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(215, 215, 215, 1);
+}
+
+.node-1_116 {
+  position: absolute;
+  left: 48.000000000000114px;
+  top: 272px;
+  width: 120px;
+  height: 18px;
+  background-color: rgba(54, 51, 65, 1);
+  font-size: 15px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 18px;
+  color: rgba(54, 51, 65, 1);
+}
+
+.node-1_117 {
+  position: absolute;
+  left: 32.000000000000114px;
+  top: 310px;
+  width: 329px;
+  height: 59px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid rgba(215, 215, 215, 1);
+}
+
+.node-1_118 {
+  position: absolute;
+  left: 48.000000000000114px;
+  top: 330.5px;
+  width: 69px;
+  height: 18px;
+  background-color: rgba(192, 192, 192, 1);
+  font-size: 15px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 18px;
+  color: rgba(192, 192, 192, 1);
+}
+
+.node-1_120 {
+  position: absolute;
+  left: 16.000000000000114px;
+  top: 662px;
+  width: 361px;
+  height: 46px;
+  border-radius: 62px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background-image: linear-gradient(90deg, rgba(149, 34, 140, 1) 0%, rgba(58, 60, 179, 1) 100%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+
+.node-1_123 {
+  position: absolute;
+  left: 172.0000000000001px;
+  top: 674px;
+  width: 49px;
+  height: 22px;
+  background-color: rgba(255, 255, 255, 1);
+  font-size: 15px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+  color: rgba(255, 255, 255, 1);
+}
+
+.node-1_125 {
+  position: absolute;
+  left: 16.000000000000114px;
+  top: 720px;
+  width: 361px;
+  height: 46px;
+  border-radius: 62px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(225, 224, 230, 1);
+}
+
+.node-1_126 {
+  position: absolute;
+  left: 141.5000000000001px;
+  top: 732px;
+  width: 110px;
+  height: 22px;
+  background-color: rgba(54, 51, 65, 1);
+  font-size: 15px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 600;
+  line-height: 22px;
+  color: rgba(54, 51, 65, 1);
+}
+
+.node-1_127 {
+  position: absolute;
+  left: 16.000000000000114px;
+  top: 778px;
+  width: 361px;
+  height: 37px;
+  background-color: rgba(54, 51, 65, 0.800000011920929);
+  font-size: 13px;
+  font-family: "Inter", system-ui, sans-serif;
+  font-weight: 500;
+  line-height: 15.600000381469727px;
+  color: rgba(54, 51, 65, 0.800000011920929);
+}
+
